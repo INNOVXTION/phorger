@@ -23,7 +23,7 @@ def main(file_list):
         folder_id = folder(service)
         file_uploader(service, folder_id, file_list)
         print("upload successful!")
-        return
+        return 
 
         # logging.debug("Following Files in Drive")
         # files = test_call(service)
